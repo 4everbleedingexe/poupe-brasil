@@ -1,16 +1,40 @@
-# React + Vite
+# Poupe Brasil
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A website I built for a pharmacy business using **React and Vite**.
 
-Currently, two official plugins are available:
+The goal was to create a simple, modern and responsive website where customers could browse product categories and explore what the store had to offer.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## What I worked on
 
-## React Compiler
+- Responsive design for desktop and mobile
+- Category-based navigation
+- Product showcase layout
+- Search interface
+- Interactive elements
+- Frontend structure and styling
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the Oxlint configuration
+`React` · `JavaScript` · `HTML` · `CSS` · `Vite`
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Status: On Hold
+
+This project was never fully completed.
+
+Development stopped after the agreed payment was not made. The product list and some of the information needed to finish the website were also never provided.
+
+So, I decided to keep the code, document the work and add it to my portfolio.
+
+## What I took from it
+
+Building something for a real business is different from just following a tutorial.
+
+It taught me about frontend development, real-world requirements, project planning and, probably most importantly, knowing when a project is no longer worth continuing under the conditions given.
+
+The code stays. The experience too.
+
+---
+
+`// not every project gets deployed. some still teach you something.`
+
+**4everbleeding.exe**
